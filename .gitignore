@@ -1,0 +1,43 @@
+# Local .terraform directories
+**/.terraform/*
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Terraform variable files (often contain secrets)
+*.tfvars
+*.tfvars.json
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform plan files
+*.tfplan
+*.plan
+
+# Terraform lock file
+# Uncomment if you're writing reusable modules.
+# Keep it committed for root modules.
+# .terraform.lock.hcl
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# Ignore local environment files
+**/.env
+**/.env.*
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
